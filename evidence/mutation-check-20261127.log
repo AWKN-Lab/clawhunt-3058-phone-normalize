@@ -1,0 +1,10 @@
+original SHA256: 2ebb952e4596ab2f5c15e122dea633dd9d58422392d77ff4b4f26332efac2f84
+=== A 相：原实现 ===
+51 passed in 0.18s
+=== B 相：变异（手机号第二位去掉 9）===
+1 failed, 50 passed in 0.31s
+B 相变红用例含 19x 号段，符合预期
+=== C 相：恢复后复跑 ===
+51 passed in 0.19s
+源文件 SHA256 变异前后一致：2ebb952e4596ab2f5c15e122dea633dd9d58422392d77ff4b4f26332efac2f84
+MUTATION CHECK: PASS
